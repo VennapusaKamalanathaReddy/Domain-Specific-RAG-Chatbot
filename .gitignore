@@ -1,0 +1,26 @@
+# Environment Variables
+.env
+
+# Python Caches and Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# Vector Store local files
+vector_store/
+
+# Log Files
+*.log
+logs/
+
+# Uploaded academic documents (optional, ignore user uploads)
+documents/*.pdf
+!documents/.gitkeep
